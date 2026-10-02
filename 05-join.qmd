@@ -520,7 +520,7 @@ inner_join(orders, new_customers2)
 
 ## Exercises
 
-There's lots of different use cases for the `****_join()` functions. These exercises will allow you to practice different joins. If you have any examples of where joins might be helpful in your own work, please post them on Teams, as having many concrete examples can help distinguish between the different joins.
+There's lots of different use cases for the `****_join()` functions. These exercises will allow you to practice different joins. Think about examples of where joins might be helpful in your own work, and be ready to discuss them in class.
 
 ### Grade data
 

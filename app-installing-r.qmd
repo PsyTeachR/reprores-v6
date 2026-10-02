@@ -206,4 +206,4 @@ If that works and you can install packages, set this library path permanently:
 
 The code in your .Rprofile will now run every time you start up R. 
 
-As always, if you're having issues, please ask on Teams or come to office hours.
+As always, if you're having issues, please DM the instructor on Teams or come to office hours.

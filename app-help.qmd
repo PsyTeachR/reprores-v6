@@ -5,7 +5,7 @@
 <div class="meme right"><img src="images/memes/screenshot-anakin-padme.png"
      alt="4-panel Anakin and Padme meme - Akankin: I need help with this error; Padme (smiling face): You'll copy-paste the code, not use a screenshot, right?; Anakin: (intense face); Padme (worried face): Right??" /></div>
 
-You have run into a problem and need to get help on a forum like our class MS Teams channel. What is the right way to share your code?
+You have run into a problem and need to get help on a forum like Teams. What is the right way to share your code?
 
 Please do *not* share a screenshot unless you are asked, or if it is not the code that is giving you problems, but something weird is happening with the RStudio IDE.
 

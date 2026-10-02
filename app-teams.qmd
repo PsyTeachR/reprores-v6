@@ -1,6 +1,6 @@
 # Using Teams {#sec-teams}
 
-If you are in the UofG Data Skills for Reproducible Research class, we will be using Teams for class communication and getting help. This page gives you some tips on how to do this effectively.
+If you are in the UofG Data Skills for Reproducible Research class, you can DM the instructor on Teams for help. This page gives you some tips on how to do this effectively.
 
 ## What is the best way to share R code on Microsoft Teams?
 

@@ -398,7 +398,7 @@ Run the following code in the console, but change the values of `name` and `age`
 name <- "Lisa"
 age <- 48
 today <- Sys.Date()
-halloween <- as.Date("2025-10-31")
+halloween <- as.Date("2026-10-31")
 ```
 :::
 

@@ -617,7 +617,7 @@ gtag('config', 'G-6NP3MF25W3', { 'anonymize_ip': true});
 </li>
 <li>other (you need to load each package to use these)
 <ul>
-<li>beepr:: <code>beepr::beep()</code>
+<li>beepr:: <code><a href="https://rdrr.io/pkg/beepr/man/beep.html">beepr::beep()</a></code>
 </li>
 <li>devtools:: <code><a href="https://devtools.r-lib.org/reference/install-deprecated.html">devtools::install_github()</a></code>
 </li>
@@ -833,7 +833,7 @@ Note
 <p>When you load the <pkg>tidyverse</pkg> it automatically loads all of the above packages, however, it can be helpful to know which package a function comes from if you need to Google it. If a <a href="https://psyteachr.github.io/glossary/f#function" target="_blank" class="glossary" title="A named section of code that can be reused.">function</a> is in <a href="https://psyteachr.github.io/glossary/b#base-r" target="_blank" class="glossary" title="The set of R functions that come with a basic installation of R, before you add external packages.">base R</a> or a loaded package, you can type <code>?function_name</code> in the console to access the help file. At the top of the help it will give you the function and package name.</p>
 <p>If the package isn’t loaded, use <code>?package_name::function_name</code> or specify the package in the <code><a href="https://rdrr.io/r/utils/help.html">help()</a></code> function. When you aren’t sure what package the function is in, use the shortcut <code>??function_name</code>.</p>
 <div class="try">
-<p>Use the methods above to get help for the <code>beepr::beep()</code> function.</p>
+<p>Use the methods above to get help for the <code><a href="https://rdrr.io/pkg/beepr/man/beep.html">beepr::beep()</a></code> function.</p>
 <div class="cell" data-webex.hide="true">
 <div class="webex-solution">
 <button>
@@ -852,7 +852,7 @@ Solution
 </div>
 </div>
 </div>
-<p>Function help is always organised in the same way. For example, look at the help for <code>?beepr::beep</code>. At the top, it tells you the name of the function and its package in curly brackets, then a short description of the function, followed by a longer description. The <strong>Usage</strong> section shows the function with all of its <a href="https://psyteachr.github.io/glossary/a#argument" target="_blank" class="glossary" title="A variable that provides input to a function.">arguments</a>. If any of those arguments have default values, they will be shown like <code>function(arg = default)</code>. The <strong>Arguments</strong> section lists each argument with an explanation. There may be a <strong>Details</strong> section after this with even more detail about the functions. The <strong>Examples</strong> section is last, and shows examples that you can run in your console window to see how the function works.</p>
+<p>Function help is always organised in the same way. For example, look at the help for <code><a href="https://rdrr.io/pkg/beepr/man/beep.html">?beepr::beep</a></code>. At the top, it tells you the name of the function and its package in curly brackets, then a short description of the function, followed by a longer description. The <strong>Usage</strong> section shows the function with all of its <a href="https://psyteachr.github.io/glossary/a#argument" target="_blank" class="glossary" title="A variable that provides input to a function.">arguments</a>. If any of those arguments have default values, they will be shown like <code>function(arg = default)</code>. The <strong>Arguments</strong> section lists each argument with an explanation. There may be a <strong>Details</strong> section after this with even more detail about the functions. The <strong>Examples</strong> section is last, and shows examples that you can run in your console window to see how the function works.</p>
 <div class="try">
 <p>Use function help to answer the following questions.</p>
 <ul>
@@ -981,7 +981,7 @@ Solution
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb18-1"><a href="#cb18-1"></a>name <span class="ot">&lt;-</span> <span class="st">"Lisa"</span></span>
 <span id="cb18-2"><a href="#cb18-2"></a>age <span class="ot">&lt;-</span> <span class="dv">48</span></span>
 <span id="cb18-3"><a href="#cb18-3"></a>today <span class="ot">&lt;-</span> <span class="fu">Sys.Date</span>()</span>
-<span id="cb18-4"><a href="#cb18-4"></a>halloween <span class="ot">&lt;-</span> <span class="fu">as.Date</span>(<span class="st">"2025-10-31"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb18-4"><a href="#cb18-4"></a>halloween <span class="ot">&lt;-</span> <span class="fu">as.Date</span>(<span class="st">"2026-10-31"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
 <p>You’ll see that four objects now appear in the environment pane:</p>

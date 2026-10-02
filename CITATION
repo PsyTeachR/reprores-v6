@@ -7,8 +7,11 @@ authors:
 - family-names: "Barr"
   given-names: "Dale"
   orcid: "https://orcid.org/0000-0002-1121-4608"
+- family-names: "Nordmann"
+  given-names: "Emily"
+  orcid: "https://orcid.org/0000-0002-0806-1081"
 title: "Data Skills for Reproducible Research"
-version: 5.1
-date-released: 2025-10-03
+version: 6.2
+date-released: 2026-10-02
 url: "https://github.com/psyteachr/reprores-v6/"
 doi: 10.5281/zenodo.6527194
