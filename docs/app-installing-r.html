@@ -694,7 +694,7 @@ Figure&nbsp;A.3: Updating RStudio
 <p>For a Mac, you can use the <a href="https://github.com/AndreaCirilloAC/updateR"><pkg>updateR</pkg></a> package. You’ll need to install this from GitHub. You will be asked to type your system password (that you use to log into your computer) in the console pane. If relevant, it will ask you if you want to restore your packages for a new major version.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1"></a><span class="co"># install from github</span></span>
-<span id="cb6-2"><a href="#cb6-2"></a>devtools<span class="sc">::</span><span class="fu">install_github</span>(<span class="st">"AndreaCirilloAC/updateR"</span>)</span>
+<span id="cb6-2"><a href="#cb6-2"></a>pak<span class="sc">::</span><span class="fu">pak</span>(<span class="st">"AndreaCirilloAC/updateR"</span>)</span>
 <span id="cb6-3"><a href="#cb6-3"></a></span>
 <span id="cb6-4"><a href="#cb6-4"></a><span class="co"># update your R version, you will need your system password</span></span>
 <span id="cb6-5"><a href="#cb6-5"></a>updateR<span class="sc">::</span><span class="fu">updateR</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>

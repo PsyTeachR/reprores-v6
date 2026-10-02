@@ -24,7 +24,7 @@
 #| label: setup
 #| include: false
 library(tidyverse) # for data wrangling
-# devtools::install_github("debruine/faux") 
+# pak::pak("debruine/faux") 
 library(faux)      # data simulation
 library(plotly)    # create a 3D plot to visualise correlations
 # MASS::mvrnorm() is used without loading MASS

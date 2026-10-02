@@ -86,7 +86,8 @@ Imports:
     skimr,
     DT,
     kableExtra,
-    papaja
+    papaja,
+    pak
 VignetteBuilder: knitr
 Depends: 
     R (>= 4.1)

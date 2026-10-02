@@ -619,7 +619,7 @@ gtag('config', 'G-6NP3MF25W3', { 'anonymize_ip': true});
 <ul>
 <li>beepr:: <code><a href="https://rdrr.io/pkg/beepr/man/beep.html">beepr::beep()</a></code>
 </li>
-<li>devtools:: <code><a href="https://devtools.r-lib.org/reference/install-deprecated.html">devtools::install_github()</a></code>
+<li>pak:: <code><a href="https://pak.r-lib.org/reference/pak.html">pak::pak()</a></code>
 </li>
 </ul>
 </li>
@@ -749,16 +749,16 @@ Figure&nbsp;1.1: The RStudio IDE
 <p>Here are some other packages you’ll want to install for the first chapter.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1"></a><span class="fu">install.packages</span>(<span class="st">"beepr"</span>)     <span class="co"># for beeps</span></span>
-<span id="cb2-2"><a href="#cb2-2"></a><span class="fu">install.packages</span>(<span class="st">"devtools"</span>)  <span class="co"># for installing packages from github</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb2-2"><a href="#cb2-2"></a><span class="fu">install.packages</span>(<span class="st">"pak"</span>)  <span class="co"># for installing packages from github</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>Once you’ve installed the <pkg>devtools</pkg> package, you can also install packages from repositories other than CRAN, such as github. The following code installs the development version of a package for guiding computational reproducibility reviews.</p>
+<p>Once you’ve installed the <pkg>pak</pkg> package, you can also install packages from repositories other than CRAN, such as github. The following code installs the development version of a package for guiding computational reproducibility reviews.</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1"></a><span class="co"># install compreprev package </span></span>
-<span id="cb3-2"><a href="#cb3-2"></a>devtools<span class="sc">::</span><span class="fu">install_github</span>(<span class="st">"debruine/compreprev"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb3-2"><a href="#cb3-2"></a>pak<span class="sc">::</span><span class="fu">pak</span>(<span class="st">"debruine/compreprev"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </section><section id="loading-a-package" class="level3" data-number="1.2.2"><h3 data-number="1.2.2" class="anchored" data-anchor-id="loading-a-package">
 <span class="header-section-number">1.2.2</span> Loading a package</h3>
-<p>This is done using the <code><a href="https://rdrr.io/r/base/library.html">library()</a></code> function. This is like <strong>launching</strong> an app on your phone: the functionality is only there where the app is launched and remains there until you close the app or restart. For example, when you run <code><a href="https://devtools.r-lib.org/">library(devtools)</a></code> within a session, the functions in the package referred to by <code>devtools</code> will be made available for your R session. The next time you start R, you will need to run <code><a href="https://devtools.r-lib.org/">library(devtools)</a></code> again if you want to access that package.</p>
+<p>This is done using the <code><a href="https://rdrr.io/r/base/library.html">library()</a></code> function. This is like <strong>launching</strong> an app on your phone: the functionality is only there where the app is launched and remains there until you close the app or restart. For example, when you run <code><a href="https://pak.r-lib.org/">library(pak)</a></code> within a session, the functions in the package referred to by <code>pak</code> will be made available for your R session. The next time you start R, you will need to run <code><a href="https://pak.r-lib.org/">library(pak)</a></code> again if you want to access that package.</p>
 <div class="try">
 <p>After installing the <pkg>beepr</pkg> package, you can load it for your current R session as follows:</p>
 <div class="cell">

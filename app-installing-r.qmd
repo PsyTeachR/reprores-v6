@@ -124,7 +124,7 @@ For a Mac, you can use the [<pkg>updateR</pkg>](https://github.com/AndreaCirillo
 ```{r}
 #| eval: false
 # install from github
-devtools::install_github("AndreaCirilloAC/updateR")
+pak::pak("AndreaCirilloAC/updateR")
 
 # update your R version, you will need your system password
 updateR::updateR()

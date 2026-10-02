@@ -249,7 +249,7 @@ Inside your code chunk, add the code you created in @sec-objects.
 
 ```{r}
 name <- "Lisa"
-age <- 48
+age <- 49
 today <- Sys.Date()
 halloween <- as.Date("2026-10-31")
 ```

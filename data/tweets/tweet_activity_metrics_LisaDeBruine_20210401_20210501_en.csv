@@ -88,7 +88,7 @@ All welcome; a link will be posted at https://t.co/A2KZYqiv9b on the date.","202
 "1385552053825679361","https://twitter.com/LisaDeBruine/status/1385552053825679361","@GootjesFrank If you're curious, you can reproduce this with an Rmd file that is only this:
 
 ```{r}
-# devtools::install_github(""debruine/webmorphR"")
+# pak::pak(""debruine/webmorphR"")
 library(webmorphR)
 
 s &lt;- demo_stim() %&gt;% align(procrustes = TRUE)

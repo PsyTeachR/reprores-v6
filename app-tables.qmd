@@ -12,7 +12,7 @@ library(flextable)
 First, let's get some data. I've included a subset of data for the first nine pokemon from Dave Parr's pokedex package. We have some character and numeric columns, plus some missing data (not all pokemon have a secondary type).
 
 ```{r}
-# devtools::install_github("DaveParr/pokedex")
+# pak::pak("DaveParr/pokedex")
 # data from pokedex::pokemon
 
 pokemon <- data.frame(

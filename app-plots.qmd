@@ -12,7 +12,7 @@ library(tidyverse)   # for data wrangling
 library(ggthemes)    # for themes
 library(patchwork)   # for combining plots
 library(plotly)      # for interactive plots
-# devtools::install_github("hrbrmstr/waffle")
+# pak::pak("hrbrmstr/waffle")
 library(waffle)      # for waffle plots
 library(ggbump)      # for bump plots
 library(treemap)     # for treemap plots
@@ -46,7 +46,7 @@ library(tidyverse)   # for data wrangling
 library(ggthemes)    # for themes
 library(patchwork)   # for combining plots
 library(plotly)      # for interactive plots
-# devtools::install_github("hrbrmstr/waffle")
+# pak::pak("hrbrmstr/waffle")
 library(waffle)      # for waffle plots
 library(ggbump)      # for bump plots
 library(treemap)     # for treemap plots
@@ -275,15 +275,17 @@ In Chapter\ \@ref(ggplot), we mentioned that pie charts are such a poor way to v
 ::: {.callout-warning}
 Use `r pkg("waffle")` by [hrbrmstr on GitHub](https://github.com/hrbrmstr/waffle/) using the `install_github()` function below, rather than the one on CRAN you get from using `install.packages()`.
 
-```{r, eval = FALSE}
-devtools::install_github("hrbrmstr/waffle")
+```{r}
+#| eval: false
+pak::pak("hrbrmstr/waffle")
 ```
 
 :::
 
 By default, `geom_waffle()` represents each observation with a tile and splits these across 10 rows. You can play about with the `n_rows` argument to determine what works best for your data.
 
-```{r, fig.cap = "Waffle plot."}
+```{r}
+#| fig-cap: "Waffle plot."
 survey_data |> 
   count(issue_category) |>
   ggplot(aes(fill = issue_category, values = n)) +
@@ -359,7 +361,7 @@ survey_data |>
 
 ```{r}
 #| eval: false
-devtools::install_github("davidsjoberg/ggbump")
+pak::pak("davidsjoberg/ggbump")
 ```
 
 
