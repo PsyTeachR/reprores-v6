@@ -726,7 +726,7 @@ This example uses the [Growth Chart Data Tables](https://www.cdc.gov/growthchart
 We have to do a little data wrangling first. Have a look at the data after you import it and relabel `Sex` to `male` and `female` instead of `1` and `2`. Also convert `Agemos` (age in months) to years. Relabel the column `0` as `mean` and calculate a new column named `sd` as the difference between columns `1` and `0`. 
 
 ```{r load-height-data}
-orig_height_age <- read_csv("https://www.cdc.gov/growthcharts/data/zscore/zstatage.csv") 
+orig_height_age <- read_csv("data/zstatage.csv") 
 
 height_age <- orig_height_age |>
   filter(Sex %in% c(1,2)) |>

@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.19">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 <meta name="description" content="This book provides an overview of skills needed for reproducible and open research using the statistical programming language R and tidyverse packages. It covers reproducible workflows, data visualisation, data tidying and wrangling, archiving, iteration and functions, probability and data simulations.">
 <title>Appendix N — Webpages – Data Skills for Reproducible Research</title>
@@ -10,10 +10,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -73,14 +76,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-5a2acb6f4ed5aeb23a104ba421924b87.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-33269adcf1721b81efc5ea7fcfe7f0ee.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-e21500bb30e7ce080c64316834ee3be8.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-09606243866072c1aa00d3ff38fff5fe.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-e21500bb30e7ce080c64316834ee3be8.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-bbcee6fbcf8bde314366f5cbde244fc3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-dfa2a00916de9ee8c66f066e5900e70b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-bbcee6fbcf8bde314366f5cbde244fc3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
+<link href="site_libs/bootstrap/bootstrap-7208565c4421fff2ec42c980d77bbec1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b726360317ce06f6af27b4d5487a1a41.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-7208565c4421fff2ec42c980d77bbec1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light"><script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
   "collapse-after": 3,
@@ -578,7 +581,7 @@ gtag('config', 'G-6NP3MF25W3', { 'anonymize_ip': true});
 <span class="header-section-number">N.1.2</span> Render the site</h3>
 <p>In the upper right “Build” pane, click on the “Build website” hammer icon. This will render the website and automatically open it in a browser window. Alternatively, type the following into the Console pane:</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1"></a>quarto<span class="sc">::</span><span class="fu">quarto_render</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-label="1"></a>quarto<span class="sc">::</span><span class="fu">quarto_render</span>()</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 <p>If you accidentally close the website and want to look at it again, you don’t have to re-render it. Click on the <code>docs</code> directory in the <code>Files</code> tab of the lower right pane, then click on <code>index.html</code> and choose <if>View in Web Browser</if>.</p>
 </section><section id="site-header" class="level3" data-number="N.1.3"><h3 data-number="N.1.3" class="anchored" data-anchor-id="site-header">
@@ -671,19 +674,19 @@ Note
 <section id="add-custom-styles" class="level3" data-number="N.3.1"><h3 data-number="N.3.1" class="anchored" data-anchor-id="add-custom-styles">
 <span class="header-section-number">N.3.1</span> Add custom styles</h3>
 <p>A custom style sheet is a document that determines how each element of your website should look. The default website already created one for you called <code>styles.css</code> and referenced in to the _quarto.yml file. If you’re creating a website from scratch, you can make a plain text file and link it by adding <code>css: styles.css</code> under <code>format: html</code> in the _quarto.yml file like this:</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode numberSource yaml number-lines code-with-copy"><code class="sourceCode yaml"><span id="cb4-1"><a href="#cb4-1"></a><span class="fu">format</span><span class="kw">:</span></span>
-<span id="cb4-2"><a href="#cb4-2"></a><span class="at">  </span><span class="fu">html</span><span class="kw">:</span></span>
-<span id="cb4-3"><a href="#cb4-3"></a><span class="at">    </span><span class="fu">css</span><span class="kw">:</span><span class="at"> styles.css</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode numberSource yaml number-lines code-with-copy"><code class="sourceCode yaml"><span id="cb4-1"><a href="#cb4-1" aria-label="1"></a><span class="fu">format</span><span class="kw">:</span></span>
+<span id="cb4-2"><a href="#cb4-2" aria-label="2"></a><span class="at">  </span><span class="fu">html</span><span class="kw">:</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-label="3"></a><span class="at">    </span><span class="fu">css</span><span class="kw">:</span><span class="at"> styles.css</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Then you need to add your custom styles in this file The web has thousands of guides to CSS, but <a href="https://www.codecademy.com/en/tracks/htmlcss">codeacademy</a> has great interactive tutorials for learning html, css, and even more advanced web coding like javascript.</p>
 <p>However, the basics of css are easy to learn and it’s best to just start playing around with it. Add the following text to your <code>style.css</code> file and re-render the website.</p>
 </section><section id="change-global-fonts-and-colours" class="level3" data-number="N.3.2"><h3 data-number="N.3.2" class="anchored" data-anchor-id="change-global-fonts-and-colours">
 <span class="header-section-number">N.3.2</span> Change global fonts and colours</h3>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode numberSource css number-lines code-with-copy"><code class="sourceCode css"><span id="cb5-1"><a href="#cb5-1"></a>body {</span>
-<span id="cb5-2"><a href="#cb5-2"></a>  <span class="kw">font-size</span><span class="ch">:</span> <span class="dv">2</span><span class="dt">em</span><span class="op">;</span></span>
-<span id="cb5-3"><a href="#cb5-3"></a>  <span class="kw">font-family</span><span class="ch">:</span> <span class="st">"Times New Roman"</span><span class="op">;</span></span>
-<span id="cb5-4"><a href="#cb5-4"></a>  <span class="kw">color</span><span class="ch">:</span> <span class="cn">white</span><span class="op">;</span></span>
-<span id="cb5-5"><a href="#cb5-5"></a>  <span class="kw">background-color</span><span class="ch">:</span> <span class="cn">#660000</span><span class="op">;</span></span>
-<span id="cb5-6"><a href="#cb5-6"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode numberSource css number-lines code-with-copy"><code class="sourceCode css"><span id="cb5-1"><a href="#cb5-1" aria-label="1"></a>body {</span>
+<span id="cb5-2"><a href="#cb5-2" aria-label="2"></a>  <span class="kw">font-size</span><span class="ch">:</span> <span class="dv">2</span><span class="dt">em</span><span class="op">;</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-label="3"></a>  <span class="kw">font-family</span><span class="ch">:</span> <span class="st">"Times New Roman"</span><span class="op">;</span></span>
+<span id="cb5-4"><a href="#cb5-4" aria-label="4"></a>  <span class="kw">color</span><span class="ch">:</span> <span class="cn">white</span><span class="op">;</span></span>
+<span id="cb5-5"><a href="#cb5-5" aria-label="5"></a>  <span class="kw">background-color</span><span class="ch">:</span> <span class="cn">#660000</span><span class="op">;</span></span>
+<span id="cb5-6"><a href="#cb5-6" aria-label="6"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <style>
   #body-example * {
     font-size: 2em;
@@ -699,26 +702,26 @@ Note
 </section><section id="change-certain-elements" class="level3" data-number="N.3.3"><h3 data-number="N.3.3" class="anchored" data-anchor-id="change-certain-elements">
 <span class="header-section-number">N.3.3</span> Change certain elements</h3>
 <p>Maybe you only want to change the font colour for your headings, not the rest of the text. You can apply a style to a specific <em>element</em> type by specifying the element name before the curly brackets.</p>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode numberSource css number-lines code-with-copy"><code class="sourceCode css"><span id="cb6-1"><a href="#cb6-1"></a>h1<span class="op">,</span> h2<span class="op">,</span> h3 {</span>
-<span id="cb6-2"><a href="#cb6-2"></a>  <span class="kw">text-align</span><span class="ch">:</span> <span class="dv">center</span><span class="op">;</span></span>
-<span id="cb6-3"><a href="#cb6-3"></a>  <span class="kw">color</span><span class="ch">:</span> <span class="fu">hsl(</span><span class="dv">0</span><span class="op">,</span> <span class="dv">100</span><span class="dt">%</span><span class="op">,</span> <span class="dv">20</span><span class="dt">%</span><span class="fu">)</span><span class="op">;</span></span>
-<span id="cb6-4"><a href="#cb6-4"></a>}</span>
-<span id="cb6-5"><a href="#cb6-5"></a></span>
-<span id="cb6-6"><a href="#cb6-6"></a>h3 {</span>
-<span id="cb6-7"><a href="#cb6-7"></a>  <span class="kw">font-style</span><span class="ch">:</span> <span class="dv">italic</span><span class="op">;</span></span>
-<span id="cb6-8"><a href="#cb6-8"></a>}</span>
-<span id="cb6-9"><a href="#cb6-9"></a></span>
-<span id="cb6-10"><a href="#cb6-10"></a>p {</span>
-<span id="cb6-11"><a href="#cb6-11"></a>  <span class="kw">border</span><span class="ch">:</span> <span class="dv">1</span><span class="dt">px</span> <span class="dv">solid</span> <span class="cn">green</span><span class="op">;</span></span>
-<span id="cb6-12"><a href="#cb6-12"></a>  <span class="kw">padding</span><span class="ch">:</span> <span class="dv">10</span><span class="dt">px</span><span class="op">;</span></span>
-<span id="cb6-13"><a href="#cb6-13"></a>  <span class="kw">line-height</span><span class="ch">:</span> <span class="dv">2</span><span class="op">;</span></span>
-<span id="cb6-14"><a href="#cb6-14"></a>}</span>
-<span id="cb6-15"><a href="#cb6-15"></a></span>
-<span id="cb6-16"><a href="#cb6-16"></a>ul {</span>
-<span id="cb6-17"><a href="#cb6-17"></a>  <span class="kw">border</span><span class="ch">:</span> <span class="dv">3</span><span class="dt">px</span> <span class="dv">dotted</span> <span class="cn">red</span><span class="op">;</span></span>
-<span id="cb6-18"><a href="#cb6-18"></a>  <span class="kw">border-radius</span><span class="ch">:</span> <span class="dv">10</span><span class="dt">px</span><span class="op">;</span></span>
-<span id="cb6-19"><a href="#cb6-19"></a>  <span class="kw">padding</span><span class="ch">:</span> <span class="dv">10</span><span class="dt">px</span> <span class="dv">30</span><span class="dt">px</span><span class="op">;</span></span>
-<span id="cb6-20"><a href="#cb6-20"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode numberSource css number-lines code-with-copy"><code class="sourceCode css"><span id="cb6-1"><a href="#cb6-1" aria-label="1"></a>h1<span class="op">,</span> h2<span class="op">,</span> h3 {</span>
+<span id="cb6-2"><a href="#cb6-2" aria-label="2"></a>  <span class="kw">text-align</span><span class="ch">:</span> <span class="dv">center</span><span class="op">;</span></span>
+<span id="cb6-3"><a href="#cb6-3" aria-label="3"></a>  <span class="kw">color</span><span class="ch">:</span> <span class="fu">hsl(</span><span class="dv">0</span><span class="op">,</span> <span class="dv">100</span><span class="dt">%</span><span class="op">,</span> <span class="dv">20</span><span class="dt">%</span><span class="fu">)</span><span class="op">;</span></span>
+<span id="cb6-4"><a href="#cb6-4" aria-label="4"></a>}</span>
+<span id="cb6-5"><a href="#cb6-5" aria-label="5"></a></span>
+<span id="cb6-6"><a href="#cb6-6" aria-label="6"></a>h3 {</span>
+<span id="cb6-7"><a href="#cb6-7" aria-label="7"></a>  <span class="kw">font-style</span><span class="ch">:</span> <span class="dv">italic</span><span class="op">;</span></span>
+<span id="cb6-8"><a href="#cb6-8" aria-label="8"></a>}</span>
+<span id="cb6-9"><a href="#cb6-9" aria-label="9"></a></span>
+<span id="cb6-10"><a href="#cb6-10" aria-label="10"></a>p {</span>
+<span id="cb6-11"><a href="#cb6-11" aria-label="11"></a>  <span class="kw">border</span><span class="ch">:</span> <span class="dv">1</span><span class="dt">px</span> <span class="dv">solid</span> <span class="cn">green</span><span class="op">;</span></span>
+<span id="cb6-12"><a href="#cb6-12" aria-label="12"></a>  <span class="kw">padding</span><span class="ch">:</span> <span class="dv">10</span><span class="dt">px</span><span class="op">;</span></span>
+<span id="cb6-13"><a href="#cb6-13" aria-label="13"></a>  <span class="kw">line-height</span><span class="ch">:</span> <span class="dv">2</span><span class="op">;</span></span>
+<span id="cb6-14"><a href="#cb6-14" aria-label="14"></a>}</span>
+<span id="cb6-15"><a href="#cb6-15" aria-label="15"></a></span>
+<span id="cb6-16"><a href="#cb6-16" aria-label="16"></a>ul {</span>
+<span id="cb6-17"><a href="#cb6-17" aria-label="17"></a>  <span class="kw">border</span><span class="ch">:</span> <span class="dv">3</span><span class="dt">px</span> <span class="dv">dotted</span> <span class="cn">red</span><span class="op">;</span></span>
+<span id="cb6-18"><a href="#cb6-18" aria-label="18"></a>  <span class="kw">border-radius</span><span class="ch">:</span> <span class="dv">10</span><span class="dt">px</span><span class="op">;</span></span>
+<span id="cb6-19"><a href="#cb6-19" aria-label="19"></a>  <span class="kw">padding</span><span class="ch">:</span> <span class="dv">10</span><span class="dt">px</span> <span class="dv">30</span><span class="dt">px</span><span class="op">;</span></span>
+<span id="cb6-20"><a href="#cb6-20" aria-label="20"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <style>
   #h-example h2, 
   #h-example h3, 
